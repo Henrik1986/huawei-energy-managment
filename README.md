@@ -1,5 +1,5 @@
-# 📢📢📢📢REPOT ÄR HAR FLYTTA📢📢📢📢 
-https://github.com/Henrik1986/sem-energy-manager 
+# 📢REPOT ÄR HAR FLYTTA OCH STÄNGS NER DEN 1 JANUARI 2027
+# 🚀 DU HITTAR DET NYA REPOT HÄR: https://github.com/Henrik1986/sem-energy-manager 
 
 
 
